@@ -11,11 +11,8 @@ RUN pip install --no-cache-dir -r requirements.txt
 #copy application code into /code
 COPY . .
 
-# RUN COLLECT STATIC
-#comment out.
 RUN python manage.py collectstatic --noinput
 
-#FOR TESTING
 EXPOSE 8000
 
 # RUN GUNICORN, AND BIND BY PORT 8000
